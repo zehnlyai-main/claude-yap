@@ -1,0 +1,24 @@
+{
+  "name": "Formal",
+  "description": "Professional and corporate",
+  "stop_messages": [
+    "Task completed successfully",
+    "Implementation finished",
+    "All changes applied",
+    "Work complete, ready for review",
+    "Execution finished",
+    "Changes committed successfully",
+    "Task done, awaiting next instruction",
+    "Operation completed without errors"
+  ],
+  "notification_messages": [
+    "Action required: awaiting your approval",
+    "Input needed to proceed",
+    "Pending your review and decision",
+    "Approval required to continue",
+    "Your attention is needed",
+    "Awaiting authorization to proceed",
+    "Decision point reached",
+    "Manual intervention required"
+  ]
+}

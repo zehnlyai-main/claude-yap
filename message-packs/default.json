@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "description": "The OG claude-yap vibes",
+  "stop_messages": [
+    "Done {name} 🫡",
+    "Cooked {name} 🍳",
+    "Crushed it {name} 💪",
+    "Boom, done {name} 🎤",
+    "Finished, go check it {name} 👀",
+    "Mic drop {name} 🎙️",
+    "Baked {name} 🧁",
+    "All done {name} ✅",
+    "Shipped it {name} 🚀",
+    "Nailed it {name} 🔨",
+    "Easy money {name} 💰",
+    "Chef's kiss {name} 🤌"
+  ],
+  "notification_messages": [
+    "{name}, you should see this 🙈😂",
+    "{name}, your attention please 🫣",
+    "{name}, I'm stuck without you 🥺",
+    "{name}, come look at this real quick 👀",
+    "{name}, I made something... approve? 🐶",
+    "{name}, help me help you 😤",
+    "{name}, pretty please? 🥹",
+    "{name}, I need your wisdom 🧙",
+    "{name}, quick question for you 🤔",
+    "{name}, waiting on you 🫠"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Anime",
+  "description": "Senpai notice me mode",
+  "stop_messages": [
+    "Senpai, I finished! uwu ✨",
+    "Task complete desu~ {name} 🌸",
+    "Yatta! All done {name}! 🎌",
+    "Mission accomplished {name}-sama 🗡️",
+    "Sugoi! It's finished {name} 💫",
+    "Omae wa... done {name} 😤",
+    "Plus ultra {name}! Task complete! 💥",
+    "Believe it {name}! Done! 🍥",
+    "Nailed it {name}-kun 🎯",
+    "GG {name}, victory royale 🏆"
+  ],
+  "notification_messages": [
+    "S-senpai... I need help 🥺👉👈",
+    "{name}-sama, please look! 🌸",
+    "Notice me {name}! I have a question! 📢",
+    "{name}-san, your approval onegaishimasu 🙏",
+    "Eto... {name}? Can you check this? 😳",
+    "Ara ara {name}, come see this~ 🦊",
+    "{name}-dono, I require your wisdom 🧙",
+    "Nani?! {name}, something needs your attention! 😱"
+  ]
+}

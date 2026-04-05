@@ -1,0 +1,26 @@
+{
+  "name": "Casual",
+  "description": "Chill vibes only",
+  "stop_messages": [
+    "Yo {name}, it's done ✌️",
+    "All good {name} 😎",
+    "Wrapped up {name} 🎁",
+    "That's a wrap {name} 🎬",
+    "We're golden {name} 🌟",
+    "Sorted {name} 👌",
+    "Handled it {name} 🤙",
+    "EZ clap {name} 👏",
+    "No cap, it's done {name} 🧢",
+    "Vibes are immaculate {name} ✨"
+  ],
+  "notification_messages": [
+    "Hey {name}, got a sec? 👋",
+    "Yo {name}, need you real quick 🤙",
+    "{name}, come vibe with me for a sec 🎵",
+    "Quick one for you {name} ⚡",
+    "{name}, brain needed over here 🧠",
+    "Psst {name}... look 👀",
+    "{name}, tag you're it 🏷️",
+    "Ayy {name}, check this out 🔥"
+  ]
+}

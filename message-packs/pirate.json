@@ -1,0 +1,24 @@
+{
+  "name": "Pirate",
+  "description": "Arr, set sail with notifications",
+  "stop_messages": [
+    "The task be done, cap'n {name}! 🏴‍☠️",
+    "Arr {name}, treasure secured! 💰",
+    "Land ho {name}! Work complete! ⚓",
+    "Shiver me timbers {name}, it's finished! 🦜",
+    "Yo ho ho {name}, all done! 🍻",
+    "Anchors aweigh {name}, task shipped! ⛵",
+    "Blimey {name}, that was smooth! 🌊",
+    "The deed be done cap'n {name} 🗡️"
+  ],
+  "notification_messages": [
+    "Cap'n {name}! I need orders! 🏴‍☠️",
+    "Arr {name}, the crew awaits yer decision! ⚓",
+    "{name}! Man the helm! Approval needed! 🧭",
+    "Avast {name}! Something requires yer attention! 👁️",
+    "Cap'n {name}, the map shows two paths! 🗺️",
+    "Oi {name}! Permission to proceed? 🦜",
+    "Blimey {name}, I be needin' yer wisdom! 🌊",
+    "All hands on deck {name}! Decision time! 🔔"
+  ]
+}

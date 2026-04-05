@@ -1,0 +1,12 @@
+{
+  "name_prefix": "Master",
+  "message_pack": "default",
+  "custom_stop_messages": [],
+  "custom_notification_messages": [],
+  "sounds": {
+    "stop": "Glass",
+    "notification": "Ping"
+  },
+  "editor": "auto",
+  "title": "Claude Code"
+}
